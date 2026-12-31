@@ -2,7 +2,7 @@
 // @name         clean the entire world wide web
 // @description  we need a cleaner internet. here is the start.
 // @namespace    http://tampermonkey.net/
-// @version      2026.11.25
+// @version      2026.12.31
 // @author       https://github.com/TheShellLand/tampermonkey
 // @match        https://*/*
 // @match        http://*/*
@@ -46,7 +46,7 @@ function main(log, level = 0) {
     sites.push(new SiteClass('trip.com', true, ['dialog-mask', 'adc_contain', 'new-tcp-online-adc', 'online-cross-sale', 'extChrome_Card_id', 'mc-hd__mobile', 'u-cross-rentcar-x', 'u-cross-pickup-x', 'u-cross-customtrip-x', 'extNps_Card_id', 'contentinfo', 'CrossHotelBanner_div_iddata-ig-check', 'faq_Card_idnotHidden',]))
     sites.push(new SiteClass('twitch.tv', true, ['upsell', 'tw-root--theme-light', 'prime-offers-icon', 'top-nav-get-bits-button', 'side-nav', 'subscribe-button']))
     sites.push(new SiteClass('vietjetair.com', true, ['prime', 'slick-slider', 'banner1-1723791781611.jpg', 'aip-chat-box-subpanel', 'aip-chat-window', 'aip-chat-box', 'cw_hello_message', 'Have you know about Vietjet SkyJoy', 'bannertrangdangnhaptaikhoanskyjoy']))
-    sites.push(new SiteClass('youtube.com', true, ['footer', 'ytd-guide-signin-promo-renderer']))
+    sites.push(new SiteClass('youtube.com', true, []))
 
     // shopping
     sites.push(new SiteClass('temu.com', true, ['Get the Temu App', 'Up to 90 days', 'Refund for any issues', 'Delivery guarantee', 'Sell on Temu', 'Join Now', 'Excludes local items', 'Free shipping', 'Never overpay with our Price Match Guarantee', 'Free shipping excludes local items', 'Temu homepage', 'whychoosetemu', 'Shop now, pay later with', 'Be wary of messages about delivery issues claiming to be from USPS.']))
